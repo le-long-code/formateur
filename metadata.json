@@ -1,0 +1,6 @@
+{
+  "name": "formateur.ai.studio",
+  "description": "Bilingual (FR/EN) freelance agile AI software engineering, agentic workflows, and hands-on team training website with spam-protected contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
